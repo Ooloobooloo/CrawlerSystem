@@ -8,6 +8,9 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
   <component name="CMakeProjectFlavorService">
     <option name="flavorId" value="CMakePlainProjectFlavor" />
   </component>
@@ -16,7 +19,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d5eda325-0dae-4160-9795-c3e44a128529" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ServiceProcessor/Models/Article.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServiceProcessor/Models/Article.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.CrawlerSystem/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.CrawlerSystem/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CrawlerProducer/CrawlerProducer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/CrawlerProducer/CrawlerProducer.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CrawlerProducer/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/CrawlerProducer/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServiceProcessor/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServiceProcessor/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServiceProcessor/ServiceProcessor.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServiceProcessor/ServiceProcessor.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServiceProcessor/Services/CurlWorker.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServiceProcessor/Services/CurlWorker.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServiceProcessor/appsettings.Development.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServiceProcessor/appsettings.Development.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +37,9 @@
       <entry key="_D:/FptAptech/.Net_All_Star/CrawlerSystem" value="3Fx6ZAR9b6OpvrsdHelWkuIUUEv" />
     </persistenceIdMap>
   </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
+  </component>
   <component name="EmbeddingIndexingInfo">
     <option name="cachedIndexableFilesCount" value="1" />
   </component>
@@ -36,7 +48,9 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/CrawlerProducer/Program.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ServiceProcessor/Data/ApplicationDbContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ServiceProcessor/Models/Article.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ServiceProcessor/Services/CurlWorker.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -54,7 +68,7 @@
         <option name="modeId" value="Ask" />
         <option name="model">
           <model>
-            <option name="modelType" value="builtin_family" />
+            <option name="modelType" value="builtin_id" />
             <option name="modelValue" value="auto" />
           </model>
         </option>
@@ -69,6 +83,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    ".NET Launch Settings Profile.ServiceProcessor.executor": "Run",
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -91,7 +106,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected=".NET Launch Settings Profile.CrawlerSystem">
+  <component name="RunManager" selected=".NET Launch Settings Profile.ServiceProcessor">
     <configuration name="CrawlerProducer" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -153,7 +168,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1783004430024</updated>
-      <workItem from="1783004433770" duration="1140000" />
+      <workItem from="1783004433770" duration="4914000" />
     </task>
     <task id="LOCAL-00001" summary="First Commit">
       <option name="closed" value="true" />
@@ -163,7 +178,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783005485308</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="ServiceProcessor mainframe">
+      <option name="closed" value="true" />
+      <created>1783005817145</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783005817145</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -174,7 +197,8 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="First Commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="First Commit" />
+    <MESSAGE value="ServiceProcessor mainframe" />
+    <option name="LAST_COMMIT_MESSAGE" value="ServiceProcessor mainframe" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
